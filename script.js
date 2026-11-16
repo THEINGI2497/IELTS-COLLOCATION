@@ -29,7 +29,7 @@ function getBookmarkButton(word) {
 
 
 let currentPage=1;
-let itemsPerPage=10;
+let itemsPerPage=20;
 let vocabList = [
   { word: "Acknowledge", meaning: "လက်ခံအသိအမှတ်ပြုသည်" ,
     collocation: "Acknowledge the importance of education",
@@ -1986,7 +1986,7 @@ let myTable = document.querySelector("table");
 }
 
 let colloCurrentPage=1;
-let colloItemsPerPage = 10;
+let colloItemsPerPage = 20;
 let collocationList =[
   { collocation: "Do homework", meaning: "အိမ်စာလုပ်သည်" },
 {collocation:"Do research", meaning:"ရှာဖွေသည်" },
@@ -3181,7 +3181,7 @@ if (clearBtn) {
 
 let vocabPage = 1;
 let collPage = 1;
-const perPage = 10;
+const perPage = 20;
 
 function displayTableData() {
   const start = (vocabPage - 1) * perPage;
