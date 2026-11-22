@@ -44,7 +44,7 @@ th {
 
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 576px) {
   body {
     padding: 5px;
     font-family: 'Poppins', sans-serif !important;
