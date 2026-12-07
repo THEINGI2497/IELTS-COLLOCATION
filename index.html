@@ -1,114 +1,225 @@
-<html>
-    <head><meta charset="UTF-8">
-        <meta name="viewport"
-content="width=device-width, initial-scale=1.0">
-  <title>IELTS Vocabulary</title>
-  <link rel ="stylesheet" href="style.css">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>IELTS Collocation Learning App</title>
+
+  <link rel="stylesheet" href="style.css">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
- <body>
 
-  <div class="pagination-container">
-    <button onclick="prevPage()">Previous</button>
-    <span id="pageIndicator">Page 1</span>
-    <button onclick="nextPage()">Next</button>
-  </div>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
 
-  <div class="pagination-container">
-    <button onclick="prevCollPage()">Previous</button>
-    <span id="collPageIndicator">Page 1</span>
-    <button onclick="nextCollPage()">Next</button>
-  </div>
-<div class="category-filter-container">
-  <button class="filter-btn active" onclick="switchCategory('all')">🌐 View All</button>
-  <button class="filter-btn" onclick="switchCategory('vocab')">📚 IELTS Vocabulary</button>
-  <button class="filter-btn" onclick="switchCategory('coll')">💡 Collocation</button>
-</div>
+<body>
 
+<header class="app-header">
+  <h1>IELTS Vocabulary & Collocation</h1>
+  <p>Your personal English learning space</p>
+</header>
 
-<div class="stats-dashboard">
-  <div class="stat-card">
-    <h3>📚 Total Vocab</h3>
-    <p id="totalVocabCount">0</p>
-  </div>
-  <div class="stat-card">
-    <h3>💡 Total Collocations</h3>
-    <p id="totalCollCount">0</p>
-  </div>
-  <div class="stat-card">
-    <h3>⭐ Bookmarked Items</h3>
-    <p id="totalBookmarkCount">0</p>
-  </div>
-</div>
+<main class="app-container">
 
-<div class="backup-container" style="margin: 15px 0; display: flex; gap: 10px;">
-  <button onclick="exportData()" class="btn-action">📤 Export Data (Backup)</button>
-  
-  <label for="importFile" class="btn-action" style="cursor: pointer; display: inline-block; background-color: #4f46e5; color: white; padding: 8px 16px; border-radius: 6px;">
-    📥 Import Data (Restore)
-  </label>
-  <input type="file" id="importFile" accept=".json" onchange="importData(event)" style="display: none;">
-</div>
-<button onclick="toggleDarkMode()" class="dark-mode-btn" id="darkModeBtn">🌙 Dark Mode</button>
+  <!-- Dashboard -->
+  <section class="app-dashboard">
 
-<!-- Loading State Indicator -->
-<div id="loadingState" style="text-align: center; padding: 20px; display: none;">
-  <p style="font-size: 16px; color: #4f46e5;">⏳ နေစရာ ဒေတာများကို ရယူနေပါပြီ...</p>
-</div>
+    <div class="app-welcome">
+      <h2>Welcome to Learning</h2>
+      <p>Improve your English one collocation at a time.</p>
+    </div>
 
-<div id="emptyState" style="text-align: center; padding: 30px; display: none;">
-  <p style="font-size: 16px; color: #64748b;">📭 ရှာဖွေတွေ့ရှိမှု မရှိပါ (သို့မဟုတ်) ဒေတာ မရှိသေးပါ။</p>
-</div>
+    <div class="app-menu">
 
+      <a href="#studySection" class="app-menu-card">
+        <span>📚</span>
+        <h3>Learn</h3>
+        <p>Study vocabulary and collocations</p>
+      </a>
 
-<div id="streakBadge" style="background: #fffbeb; border: 1px solid #fef3c7; padding: 8px 15px; border-radius: 8px; display: inline-flex; align-items: center; gap: 8px; font-weight: bold; color: #d97706;">
-  🔥 Daily Streak: <span id="streakCount">0</span> Days
-</div>
+      <a href="#quizContainer" class="app-menu-card">
+        <span>🧠</span>
+        <h3>Practice</h3>
+        <p>Flashcards and quiz</p>
+      </a>
 
-<button onclick="openSecondWindow()" style="padding: 8px 15px; background: #059669; color: white; border: none; border-radius: 5px; cursor: pointer;">
-  🪟 Open Multi-Screen View
-</button>
+      <a href="#streakBadge" class="app-menu-card">
+        <span>🔥</span>
+        <h3>Daily Streak</h3>
+        <p>Keep your learning habit</p>
+      </a>
 
+    </div>
+  </section>
 
+  <!-- Statistics -->
+  <section class="stats-dashboard">
 
-    </head>
-<header> <h1>IELTS & COLLOCATION</h1></header>
-    
-    <main>
-        <section>
-    
+    <div class="stat-card">
+      <h3>📚 Vocabulary</h3>
+      <p id="totalVocabCount">0</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>💡 Collocations</h3>
+      <p id="totalCollCount">0</p>
+    </div>
+
+    <div class="stat-card">
+      <h3>⭐ Bookmarks</h3>
+      <p id="totalBookmarkCount">0</p>
+    </div>
+
+  </section>
+
+  <!-- Daily Streak -->
+  <section id="streakBadge" class="streak-card">
+    🔥 Daily Streak:
+    <span id="streakCount">0</span> Days
+  </section>
+
+  <!-- Search and Study -->
+  <section id="studySection" class="study-section">
+
+    <h2>🔍 Find & Study</h2>
+
     <div class="search-container">
-        <input type="text" id="searchInput" placeholder="Search for a word, meaning, 
-        collocation"></div>
-    <p id="vocabCount" style="font-weight: bold; color: black;
-    margin-top: 5px;"></p>
-    <p id="collocationCount" style="font-weight: bold;"></p>
-    <button id="clearBtn">Clear</button>
-    <table id="vocabTable"></table>
-<h3 style="color: #333; margin-top: 20px;">Collocation</h3>
-    <table id="collocationTable"></table>
-     <button onclick="prevVocabPage()">Previous</button>
-      
-<button onclick="startQuizMode()" style="margin: 10px 0; padding: 10px 15px; cursor: pointer;">Quiz / Flashcard Mode စတင်ရန်</button>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search vocabulary, meaning, collocation..."
+      >
+    </div>
 
-<div id="quizContainer" style="display: none; margin-top: 15px; padding: 20px; border: 2px solid #4CAF50; border-radius: 8px; background-color: #f9f9f9; max-width: 400px;">
-  <h3>🧠 Flashcard / Quiz Practice</h3>
-  <p id="quizWord" style="font-size: 22px; font-weight: bold; margin: 15px 0; color: #333;"></p>
-  
-  <button onclick="showAnswer()" style="padding: 8px 12px; cursor: pointer;">အဓိပ္ပာယ် ကြည့်ရန်</button>
-  <p id="quizMeaning" style="margin-top: 15px; font-size: 18px; color: #d9534f; font-weight: bold;"></p>
-  
-  <div style="margin-top: 20px;">
-    <button onclick="nextQuizQuestion()" style="padding: 8px 12px; cursor: pointer;">နောက်တစ်ပုဒ် ➡️</button>
-    <button onclick="closeQuizMode()" style="padding: 8px 12px; cursor: pointer; background-color: #f44336; color: white; border: none;">ပိတ်မည် ✖</button>
-  </div>
-</div>
+    <div class="category-filter-container">
+      <button class="filter-btn active" onclick="switchCategory('all')">
+        🌐 View All
+      </button>
 
-    <footer> Copyright. For Ielts 2026</footer>
-    <script src="script.js"></script>
-        </section>
-        </main>
+      <button class="filter-btn" onclick="switchCategory('vocab')">
+        📚 Vocabulary
+      </button>
+
+      <button class="filter-btn" onclick="switchCategory('coll')">
+        💡 Collocations
+      </button>
+    </div>
+
+    <p id="vocabCount"></p>
+    <p id="collocationCount"></p>
+
+    <button id="clearBtn">Clear Search</button>
+
+    <div id="loadingState">
+      ⏳ Loading data...
+    </div>
+
+    <div id="emptyState">
+      📭 No matching data found.
+    </div>
+
+    <h3>IELTS Vocabulary</h3>
+    <div class="table-wrapper">
+      <table id="vocabTable"></table>
+    </div>
+
+    <div class="pagination-container">
+      <button onclick="prevPage()">Previous</button>
+      <span id="pageIndicator">Page 1</span>
+      <button onclick="nextPage()">Next</button>
+    </div>
+
+    <h3>Collocations</h3>
+    <div class="table-wrapper">
+      <table id="collocationTable"></table>
+    </div>
+
+    <div class="pagination-container">
+      <button onclick="prevCollPage()">Previous</button>
+      <span id="collPageIndicator">Page 1</span>
+      <button onclick="nextCollPage()">Next</button>
+    </div>
+
+  </section>
+
+  <!-- Practice -->
+  <section class="practice-section">
+
+    <h2>🧠 Practice</h2>
+
+    <button onclick="startQuizMode()">
+      Start Flashcard / Quiz
+    </button>
+
+    <div id="quizContainer">
+
+      <h3>Flashcard / Quiz</h3>
+
+      <p id="quizWord"></p>
+
+      <button onclick="showAnswer()">
+        Show Meaning
+      </button>
+
+      <p id="quizMeaning"></p>
+
+      <button onclick="nextQuizQuestion()">
+        Next ➡️
+      </button>
+
+      <button onclick="closeQuizMode()">
+        Close ✖
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Backup -->
+  <section class="backup-section">
+
+    <h2>💾 Data Backup</h2>
+
+    <button onclick="exportData()" class="btn-action">
+      📤 Export Backup
+    </button>
+
+    <label for="importFile" class="btn-action">
+      📥 Import Backup
+    </label>
+
+    <input
+      type="file"
+      id="importFile"
+      accept=".json"
+      onchange="importData(event)"
+    >
+
+  </section>
+
+  <!-- Settings -->
+  <section class="settings-section">
+
+    <button onclick="toggleDarkMode()" id="darkModeBtn">
+      🌙 Dark Mode
+    </button>
+
+    <button onclick="openSecondWindow()">
+      🪟 Multi-Screen View
+    </button>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>IELTS Learning App © 2026</p>
+</footer>
+
+<script src="main.js"></script>
 
 </body>
 </html>
