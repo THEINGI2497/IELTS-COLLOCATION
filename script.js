@@ -103,7 +103,7 @@ dailyPhrase: "She is a passionate advocate for environmental conservation."
   collocation: "Attach the document to the email",
   dailyPhrase: "Please attach the file to the message."
  },
-{word : "Expect,Anticipate,Foresee",meaning:"ကြိုတင် ေမျှာ်လင့်သည်",
+{word : "Expect,Anticipate,Foresee",meaning:"ကြိုတင် ေမျှာ်လင့်သည်",
   collocation: "Expect a positive outcome from the project",
   dailyPhrase: "We anticipate a large turnout for the event."
   },
@@ -115,7 +115,7 @@ dailyPhrase: "She is a passionate advocate for environmental conservation."
   collocation: "Attribute the success to teamwork",
   dailyPhrase: "The attribute of the product is its durability."
 },
-{word: "Access,Entry,Reach",meaning:"ဝင်ခွင့်ရရှိသည်",
+{word: "Access,Entry,Reach",meaning:"ဝင်ခွင့်ရရှိသည်",
   collocation: "Access the database",
   dailyPhrase: "You need permission to access this file."
 
@@ -268,7 +268,7 @@ dailyPhrase: "It is important to understand your legal obligations in any busine
   collocation: "Consider the business perspective when making decisions",
   dailyPhrase: "It's important to look at the situation from a business perspective."
 },
-{word: "Maximize profit / Maximize efficiency",meaning:"အမြင့်ဆုံး အမြတ် /စွမ်း ေဆာင်ရည်ကို အမြင့်ဆုံးဖြစ် ေအာင်လုပ်သည်",
+{word: "Maximize profit / Maximize efficiency",meaning:"အမြင့်ဆုံး အမြတ် /စွမ်း ေဆာင်ရည်ကို အမြင့်ဆုံးဖြစ် ေအာင်လုပ်သည်",
   collocation: "Maximize profit and efficiency in all business operations",
   dailyPhrase: "Look for ways to maximize profit and efficiency in your daily tasks."
 },
@@ -2055,17 +2055,17 @@ let collocationList =[
 {collocation:"Get lost",meaning:"ေပျာက်ဆုံးသည်"},
 {collocation:"Get angry",meaning:"စိတ်ဆိုးသည်"},
 {collocation:"Get a job",meaning:"အလုပ်ရသည်"},
-{collocation:"Get a ready",meaning:"အဆင့်သင့်ဖြစ်သည်"},
-{collocation:"Get a chance",meaning:"အခွင့်အလမ်းရသည်"},
+{collocation:"Get a ready",meaning:"အဆင့်သင့်ဖြစ်သည်"},
+{collocation:"Get a chance",meaning:"အခွင့်အလမ်းရသည်"},
 {collocation:"Get a promotion",meaning:"ရာထူးတိုးသည်"},
 {collocation:"Get a raise",meaning:"လစာတိုးသည်"},
 {collocation:"Get a bonus",meaning:"အပိုဆုရသည်"},
-{collocation:"Get a reward",meaning:"ဆုချီးမြှင့်ခံရသည်"},
+{collocation:"Get a reward",meaning:"ဆုချီးမြှင့်ခံရသည်"},
 {collocation:"Get a certificate",meaning:"လက်မှတ်ရသည်"},
 {collocation:"Get a diploma",meaning:"ဒီပလိုမာရသည်"},
 {collocation:"Get a degree",meaning:"ဘွဲ့ရသည်"},
 {collocation:"Get a license",meaning:"လိုင်စင်ရသည်"},
-{collocation:"Get a permit",meaning:"ခွင့်ပြုချက်ရသည်"},
+{collocation:"Get a permit",meaning:"ခွင့်ပြုချက်ရသည်"},
 {collocation:"Get a visa",meaning:"ဗီဇာရသည်"},
 {collocation:"Get a passport",meaning:"နိုင်ငံကူးလက်မှတ်ရသည်"},
 {collocation:"Get a ticket",meaning:"လက်မှတ်ရသည်"},
@@ -2290,7 +2290,7 @@ let collocationList =[
   { collocation: "Stand out", meaning: "ပေါ်လွင်ထင်ရှားသည်" },
 {collocation:"Break a habit",meaning:"အ ေလ့ထ ဆိုးကိုဖျက်သည်"},
 {collocation:"file a complaint",meaning:"တရားဝင်တိုင်ကြားစာရသည်"},
-{collocation:"deliver a speech",meaning:"မိန့်ခွန်းေပြာသည်"},
+{collocation:"deliver a speech",meaning:"မိန့်ခွန်းေပြာသည်"},
 { collocation: "Account for", meaning: "အကြောင်းပြချက်ပေးသည် / ရှင်းပြသည်" },
   { collocation: "Act on", meaning: "အကြံပြုချက်အတိုင်း ဆောင်ရွက်သည်" },
   { collocation: "Add on", meaning: "ထပ်ပေါင်းထည့်သည်" },
@@ -3525,5 +3525,3 @@ function openSecondWindow() {
 }
 
 const vocabData=JSON.parse(localStorage.getItem('vocabList'))||[];
-
-
