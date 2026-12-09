@@ -38,7 +38,7 @@ let vocabList = [
   { word: "Advocate", meaning: "ထောက်ခံအားပေးသည်" ,
 dailyPhrase: "She is a passionate advocate for environmental conservation."
   },
-  { word: "Co-found", meaning: "ပူးတွဲတည်ထောင်သည်" 
+  { word: "Co-found", meaning: "ပူးတွဲတည်ထောင်သည်" ,
     dailyPhrase: "They co-founded a successful nonprofit organization to address social issues."
   },
   { word: "Acknowledge,Recognize,Admit that", meaning:"လက်ခံရရှိသည်" ,
