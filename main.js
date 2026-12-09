@@ -1562,7 +1562,8 @@ dailyPhrase: "Make sure to compare prices before making a purchase."
      dailyPhrase: "This app has a useful search feature. / Safety is a key feature of the product. / The article features several local businesses." },
 
 
-  { word: "chatty", meaning: "စကားများသော၊ စကားပြောရတာ နှစ်သက်သော"
+  { word: "chatty", meaning: "စကားများသော၊ စကားပြောရတာ နှစ်သက်သော",
+    dailyPhrase: "She's very chatty and loves to talk. I had a chatty conversation with my friend." },
   { word: "friendly", meaning: "ဖော်ရွေသော၊ ခင်မင်ရင်းနှီးလွယ်သော",
   dailyPhrase: "She's always friendly to everyone. / He gave me a friendly smile. / The staff here are very friendly." },
   { word: "funny", meaning: "ရယ်မောဖွယ်ကောင်းသော၊ ဟာသဉာဏ်ရှိသော",
@@ -1614,7 +1615,6 @@ function renderTable(dataArray) {
     <tr>
       <th>Word</th>
       <th>Meaning</th>
-      <th>Collocation</th>
       <th>Daily Phrase</th>
       <th>Bookmark</th>
     </tr>`;
@@ -1629,7 +1629,6 @@ function renderTable(dataArray) {
           </div>
         </td>
         <td>${item.meaning || ""}</td>
-        <td>${item.collocation || ""}</td>
         <td>${item.dailyPhrase || ""}</td>
        <td>${getBookmarkButton(item.word)}</td>     
         </tr>
