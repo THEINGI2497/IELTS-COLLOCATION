@@ -396,7 +396,7 @@ footer {
 
 /* Responsive */
 
-@media (max-width: 480px) {
+@media (max-width: 767px) {
   body {
     padding: 16px;
   }
@@ -420,10 +420,54 @@ footer {
     padding: 16px;
   }
 
+th,
+td {
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
+  overflow-wrap: break-word; 
+  word-break: normal;
+}
+
+/* Responsive (အောက်ဆုံးက @media ထဲမှာ ပြင်ရန်) */
+@media (max-width: 767px) {
+  body {
+    padding: 12px; /* ဘေးဘက် နေရာပိုကျယ်အောင် နည်းနည်းလျှော့ပါ */
+  }
+
+  .app-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .app-dashboard {
+    padding: 18px;
+  }
+
+  .study-section,
+  .practice-section,
+  .backup-section,
+  .settings-section {
+    padding: 14px;
+  }
+
+  table {
+    min-width: 620px; 
+  }
+
   th,
   td {
-    padding: 8px;
-    font-size: 12px;
+    padding: 10px 8px;
+    font-size: 13px;
+  }
+
+  td button {
+    padding: 8px 10px;
+    font-size: 13px;
   }
 
   .pagination-container {
