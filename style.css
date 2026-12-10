@@ -396,9 +396,9 @@ footer {
 
 /* Responsive */
 
-@media (max-width: 768px) {
+@media (max-width: 480px) {
   body {
-    padding: 12px;
+    padding: 16px;
   }
 
   .app-menu {
